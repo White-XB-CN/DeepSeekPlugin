@@ -1,0 +1,25 @@
+# DeepSeek 官方 API 配置
+api-key: ""
+api-url: "https://api.deepseek.com/chat/completions"
+
+# 系统提示词（定义 AI 的角色）
+system-prompt: "你是一个在 Minecraft 服务器中的智慧助手，回答要生动有趣，字数控制在100字以内。"
+
+# 模型名称（官方渠道固定为 deepseek-chat）
+model-name: "deepseek-chat"
+
+# ===== 高级选项 =====
+# 冷却时间（秒）
+cooldown-seconds: 5
+
+# 每个玩家最大会话记忆条数（包含 system 和 user/assistant）
+max-history: 10
+
+# 回复最大长度（字符）
+max-reply-length: 300
+
+# 请求失败时的重试次数（不包括第一次）
+retry-times: 1
+
+# 是否启用记忆持久化（重启服务器后恢复对话记录）
+enable-memory: true
