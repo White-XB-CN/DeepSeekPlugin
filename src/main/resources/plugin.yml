@@ -1,7 +1,7 @@
 name: DeepSeekAI
 version: 2.0
 main: com.xiaobai.deepseek.DeepSeekPlugin
-author: YourName
+author: White_CN
 api-version: 1.8
 commands:
   ask:
